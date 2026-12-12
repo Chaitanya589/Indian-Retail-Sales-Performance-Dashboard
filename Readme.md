@@ -9,16 +9,16 @@ This portfolio project demonstrates structured data auditing, data cleaning, dyn
 ## Dashboard Screenshots
 
 ### 1. Executive Dashboard
-![Executive Dashboard](Screenshots/DashBoard.png)
+![Executive Dashboard](Screenshot/DashBoard.png)
 
 ### 2. Data Quality & Reconciliation Report
-![Data Quality Report](Screenshots/Data%20Quality%20Report.png)
+![Data Quality Report](Screenshot/Data%20Quality%20Report.png)
 
 ### 3. Executive Insights
-![Executive Insights](Screenshots/Insights.png)
+![Executive Insights](Screenshot/Insights.png)
 
 ### 4. Strategic Recommendations
-![Strategic Recommendations](Screenshots/Recommendations.png)
+![Strategic Recommendations](Screenshot/Recommendations.png)
 
 ---
 
